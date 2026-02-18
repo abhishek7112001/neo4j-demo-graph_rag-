@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+neo4j
+openai
+python-dotenv
+transformers
+torch
+huggingface_hub
